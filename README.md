@@ -1,7 +1,7 @@
 <p align="center"><img src="./iot-header.svg" alt="IoT in Action: Connecting Technology to Real-World Solutions" width="100%"></p>
 
 <p align="center">
-  <a href="./TIS_Group_3_.pdf"><b>📗 Read our report</b></a>
+  <a href="./TIS%20Group%203%20.pdf"><b>📗 Read our report</b></a>
 </p>
 
 <h2>🌱 Can a farm fit indoors?</h2>
